@@ -1,7 +1,5 @@
 import { useNavigate } from "react-router-dom";
 
-// TODO1: กำหนด Type สำหรับ prop 'name'
-
 type HomeProps = { name: string };
 
 const Home = ({ name }: HomeProps) => {
